@@ -1,0 +1,169 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background: #081c3a;
+}
+
+.login-page{
+    min-height:100vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(-45deg,#081c3a,#0a84ff,#00c2ff, #2563eb);
+    background-size: 400% 400%;
+    position: relative;
+    animation: bgMove 10s ease infinite;
+    overflow:hidden;
+}
+
+@keyframes bgMove{
+    0%{
+        background-position: 0% 50%;
+    }
+    50%{
+        background-position: 100% 50%;
+    }
+    100%{
+        background-position: 0% 50%;
+    }
+}
+
+.glass-card{
+    width: 420px;
+    padding:40px;
+    border-radius:30px;
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(20px);
+    box-shadow:0 20px 50px;
+    text-align: center;
+    border: 1px solid;
+    animation: fade .8s;
+}
+
+@keyframes fade{
+    from{
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to{
+        opacity: 1;
+        transform: none;
+    }
+}
+
+.login-logo{
+    filter: drop-shadow(0 0 15px #00e5ff);
+    width:140px;
+    height:140px;
+    border-radius: 50%;
+    margin-bottom:20px;
+    animation: logoGlow 2s ease-in-out infinite alternate,
+               logoFlat 3s ease-in-out infinite alternate;
+
+}
+
+@keyframes float{
+    0%{
+        filter: drop-shadow(0 0 10px #00e5ff);
+    }
+    50%{
+        filter: drop-shadow(0 0 35px #00e5ff);
+    }
+    100%{
+        filter: drop-shadow(0 0 10px #00e5ff);
+    }
+}
+h1{
+    color: white;
+    font-size: 34px;
+    margin-bottom: 30px;
+
+}
+.subtitle{
+    color: #e6f7ff;
+    margin-bottom:30px;
+}
+
+.input-box{
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius:15px;
+    padding:0 15px;
+    margin-bottom: 18px;
+    height: 55px;
+}
+
+.input-box span{
+    font-size: 20px;
+    margin-right: 10px;
+}
+
+.input-box input{
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    background: transparent;
+}
+.input-box :focus{
+    border: 2px solid #00e5ff;
+    box-shadow: 0 0 18px #00e5ff;
+}
+
+.eye-btn{
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.row{
+    display:flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 25px;
+    color: white;
+}
+
+.row a{
+    color:#00e5ff;
+    text-decoration: none;
+}
+
+.login-btn{
+    width:100%;
+    height:55px;
+    border:none;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight:bold;
+    cursor:pointer;
+    color:white;
+    background:linear-gradient(90deg,
+    #00e5ff,#3b82f6,#2563eb);
+    transform: scale(1.05);
+    box-shadow:0 0 30px #00e5ff;
+}
+
+.register-text{
+    margin-top:25px;
+    color: white;
+
+}
+
+.register-text a{
+    color:#00e5ff;
+    text-decoration:none;
+    font-weight: bold;
+}
+@media(max-width:500px){
+    .glass-card{
+        width:90%;
+    }
+}

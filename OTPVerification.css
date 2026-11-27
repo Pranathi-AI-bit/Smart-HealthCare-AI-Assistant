@@ -1,0 +1,151 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#081C3A;
+}
+
+.otp-container{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#081C3A,#0A84FF,#00C2FF);
+    padding:20px;
+}
+
+.otp-card{
+    width:430px;
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(20px);
+    border:1px solid rgba(255,255,255,0.2);
+    border-radius:25px;
+    padding:40px;
+    text-align:center;
+    box-shadow:0 15px 40px rgba(0,0,0,0.3);
+}
+
+.otp-logo{
+    width:100px;
+    margin-bottom:20px;
+    filter:drop-shadow(0 0 15px #00E5FF);
+    animation:floatLogo 3s ease-in-out infinite;
+    width:140px;
+    height:140px;
+    border-radius: 50%;
+}
+
+@keyframes floatLogo{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-8px);
+    }
+}
+
+.otp-card h1{
+    color:#fff;
+    margin-bottom:10px;
+}
+
+.otp-subtitle{
+    color:#EAFBFF;
+    margin-bottom:30px;
+    line-height:1.6;
+}
+
+.otp-boxes{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:25px;
+}
+
+.otp-boxes input{
+    width:52px;
+    height:58px;
+    border:none;
+    border-radius:12px;
+    text-align:center;
+    font-size:24px;
+    font-weight:bold;
+    outline:none;
+    transition:.3s;
+}
+
+.otp-boxes input:focus{
+    border:2px solid #00E5FF;
+    box-shadow:0 0 15px #00E5FF;
+}
+
+.timer{
+    color:white;
+    margin-bottom:20px;
+}
+
+.timer span{
+    color:#00E5FF;
+    font-weight:bold;
+}
+
+.verify-btn{
+    width:100%;
+    height:52px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:18px;
+    font-weight:bold;
+    color:white;
+    background:linear-gradient(90deg,#00E5FF,#0A84FF,#2563EB);
+    transition:.3s;
+}
+
+.verify-btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 0 20px #00E5FF;
+}
+
+.resend-btn{
+    margin-top:15px;
+    background:none;
+    border:none;
+    color:#fff;
+    cursor:pointer;
+    font-size:15px;
+}
+
+.resend-btn:hover{
+    color:#00E5FF;
+}
+
+.back-login{
+    display:block;
+    margin-top:20px;
+    text-decoration:none;
+    color:#fff;
+    font-weight:600;
+}
+
+.back-login:hover{
+    color:#00E5FF;
+}
+
+@media(max-width:500px){
+
+    .otp-card{
+        width:100%;
+        padding:30px 20px;
+    }
+
+    .otp-boxes input{
+        width:45px;
+        height:50px;
+        font-size:20px;
+    }
+
+}

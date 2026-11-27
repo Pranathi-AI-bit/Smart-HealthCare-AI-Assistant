@@ -1,0 +1,65 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.welcome-container{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(135deg, #081c3a,#0a84ff,#0cc2ff);
+    align-items: center;
+    color: white;
+}
+.welcome-logo{
+    width:140px;
+    height:140px;
+    border-radius: 50%;
+    margin-bottom: 0 auto 20px;
+    animation: logoGlow 2s ease-in-out infinite alternate;
+    
+}
+
+.title{
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 10px;  
+    letter-spacing: 1px;
+    text-shadow: 0 0 10px #20c3f5,
+                 0 0 20px #0ee4fc,
+                 0 0 35px rgba(15, 43, 255, 0.6);  
+}
+
+
+.subtitle{
+    font-size: 22px;
+    color: #e0f7fa;
+}
+
+.quote{
+    width: 70%;
+    font-size: 20px;
+    margin-top: 25px;
+    line-height: 1.6;
+    color: #fff8dc;
+}
+
+.start-btn{
+    margin-top: 35px;
+    padding: 15px 45px;
+    border:none;
+    border-radius: 30px;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    background: linear-gradient(90deg,#00e5ff,#7c3aed);
+    transition: 0.4s;
+}
+
+.start-btn:hover{
+    transform: scale(1.08);
+    box-shadow: 0 0 25px #00e5ff;
+}
